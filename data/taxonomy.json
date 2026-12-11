@@ -668,6 +668,17 @@
    "examples": [
     "Everything you need to survive and rebuild society"
    ]
+  },
+  {
+   "id": "risorse_formazione",
+   "name": "Formazione e risorse di studio",
+   "description": "Libri, corsi e percorsi consigliati per imparare una disciplina tecnica",
+   "patterns": [],
+   "domains": [],
+   "origin": "daily-2026-12-12",
+   "examples": [
+    "Ask HN: Technical books for learning AI?"
+   ]
   }
  ]
 }
