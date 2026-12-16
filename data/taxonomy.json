@@ -679,6 +679,28 @@
    "examples": [
     "Ask HN: Technical books for learning AI?"
    ]
+  },
+  {
+   "id": "auto_guida_autonoma",
+   "name": "Auto e guida autonoma",
+   "description": "Sistemi di assistenza alla guida, guida autonoma, sicurezza stradale e regole sull'uso",
+   "patterns": [],
+   "domains": [],
+   "origin": "daily-2026-12-16",
+   "examples": [
+    "OpenPilot 1.0"
+   ]
+  },
+  {
+   "id": "natura_animali",
+   "name": "Natura e animali",
+   "description": "Fauna, ecologia urbana e curiosità sul mondo animale",
+   "patterns": [],
+   "domains": [],
+   "origin": "daily-2026-12-16",
+   "examples": [
+    "Owl attacks persist outside Boston, despite capture of top suspect"
+   ]
   }
  ]
 }
