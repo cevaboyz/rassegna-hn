@@ -102,7 +102,8 @@ def candidates(hours):
 
 
 def prelabel(title, url, tax):
-    d = (urlparse(url or "").netloc or "").lower()
+    parsed = parse_url(url)
+    d = (parsed.netloc if parsed else "").lower()
     best, top = None, 0
     for t in tax:
         n = sum(len(re.findall(p, title, re.I)) for p in t["patterns"]) + 2 * sum(1 for dd in t.get("domains", []) if dd in d)
@@ -159,13 +160,29 @@ def comment_sample(rows, k=25, maxlen=550):
     return picked
 
 
+def parse_url(u):
+    """urlparse that returns None for text that only looks like a URL.
+
+    Comments are free text: a fragment such as "http://[::1" (a bracket that never closes)
+    makes urlparse raise ValueError("Invalid IPv6 URL"). One such comment must cost that
+    link, not the whole edition.
+    """
+    try:
+        return urlparse(u or "")
+    except ValueError:
+        return None
+
+
 def links_in(rows, story_url):
-    own = (urlparse(story_url or "").netloc or "").replace("www.", "")
+    own_p = parse_url(story_url)
+    own = (own_p.netloc if own_p else "").replace("www.", "")
     c = collections.Counter()
     for r in rows:
         for u in set(LINK_RX.findall(r["text"])):
             u = u.rstrip(".,;:")
-            p = urlparse(u)
+            p = parse_url(u)
+            if p is None:
+                continue
             host = p.netloc.replace("www.", "")
             if not host or host in (own, "news.ycombinator.com"):
                 continue
