@@ -701,6 +701,17 @@
    "examples": [
     "Owl attacks persist outside Boston, despite capture of top suspect"
    ]
+  },
+  {
+   "id": "archivi_digitali",
+   "name": "Archivi digitali e preservazione",
+   "description": "Biblioteche ombra, torrent, preservazione di libri e dati, copyright e condivisione P2P",
+   "patterns": [],
+   "domains": [],
+   "origin": "daily-2026-12-19",
+   "examples": [
+    "Anna's Archive Torrent Swarm Triage"
+   ]
   }
  ]
 }
