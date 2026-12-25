@@ -712,6 +712,17 @@
    "examples": [
     "Anna's Archive Torrent Swarm Triage"
    ]
+  },
+  {
+   "id": "filosofia_mente",
+   "name": "Filosofia e mente",
+   "description": "Coscienza, filosofia della mente, psicologia e dibattiti sulla natura dell'esperienza",
+   "patterns": [],
+   "domains": [],
+   "origin": "daily-2026-12-25",
+   "examples": [
+    "The hard problem of consciousness doesn't correlate with anything"
+   ]
   }
  ]
 }
