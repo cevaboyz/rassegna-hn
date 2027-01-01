@@ -723,6 +723,17 @@
    "examples": [
     "The hard problem of consciousness doesn't correlate with anything"
    ]
+  },
+  {
+   "id": "robotica",
+   "name": "Robotica e robot umanoidi",
+   "description": "Robot umanoidi, dimostrazioni e impatto dell'automazione fisica",
+   "patterns": [],
+   "domains": [],
+   "origin": "daily-2027-01-01",
+   "examples": [
+    "Optimus Gen 3 plays soccer [video]"
+   ]
   }
  ]
 }
